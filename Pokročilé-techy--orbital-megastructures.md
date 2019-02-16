@@ -1,6 +1,7 @@
 # Dyson swarm
 - organizační struktura - nahrazuje počítání orbit jednotlivých satelitů kolem slunce
 - zdroj energie
+- snižuje svítivost hvězdy
 ### Design:
 - vzdálenost od hvězdy
 - minimální rozestup/maximální velikost stanice
@@ -10,8 +11,6 @@
 - energy storage
 - space station tech (pro jednotlivé stanice)
 - swarm synchronization (na levelu podle počtu stanic)
-### Effect:
-- snižuje svítivost hvězdy
 # Dyson sphere 
 - zdroj energie
 - druhá strana funguje jako standardní stavební plocha (podle space platform techu)
