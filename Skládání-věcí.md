@@ -23,11 +23,16 @@ Výrobní postup (worksheet)
 - věci, suroviny, odpady, které to produkuje
 
 Koncept: (concept)
-- k čemu daná věc má být použitelná
+- k čemu daná věc má být použitelná (usecase)
 - z jakých částí má být složená (koncepty)
 - jaká úroveň kterých technologií je třeba
+- dědičnost z abstraktnějších konceptů
 
 Technologie:
 - na které technologie navazuje
-- se kterými techy si podobná
-Technologie:
+- se kterými techy si je podobná
+- omezující vlastnosti pro usecase konceptů
+
+Způsob použití: (usecase)
+- seznam vlastností
+- hodnoty vlastností
