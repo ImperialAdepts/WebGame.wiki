@@ -25,3 +25,9 @@ Výrobní postup (worksheet)
 Koncept: (concept)
 - k čemu daná věc má být použitelná
 - z jakých částí má být složená (koncepty)
+- jaká úroveň kterých technologií je třeba
+
+Technologie:
+- na které technologie navazuje
+- se kterými techy si podobná
+Technologie:
